@@ -1,0 +1,522 @@
+{
+  "curve_type": "group_head_curve",
+  "equation_format": "head = AQ² + BQ + C",
+  "generation_date": "2025-12-14 18:45:12",
+  "source_config": "/Users/shunjielou/Desktop/Industry_AI/代码/WaterAI/modules/pump_station/config/flow_head_mechanism.json",
+  "coefficients": {
+    "group_1+5+11": {
+      "quadratic": -5.777810141405802e-06,
+      "linear": 0.24166449080467525,
+      "intercept": -2475.356869044256,
+      "pump_ids": [
+        1,
+        5,
+        11
+      ],
+      "residual_alpha": 0.20274662951786054,
+      "residual_beta": -2589.791513217987,
+      "correction_applied": true
+    },
+    "group_3+7+9+11": {
+      "quadratic": -3.6979201225332247e-06,
+      "linear": 0.20318899583310845,
+      "intercept": -2530.2971679923094,
+      "pump_ids": [
+        3,
+        7,
+        9,
+        11
+      ],
+      "residual_alpha": 0.1757900072551453,
+      "residual_beta": -2716.3249299514446,
+      "correction_applied": true
+    },
+    "group_1+3+11": {
+      "quadratic": -5.776798991700435e-06,
+      "linear": 0.21759249550430138,
+      "intercept": -1973.4325720992304,
+      "pump_ids": [
+        1,
+        3,
+        11
+      ],
+      "residual_alpha": 0.17876552270776383,
+      "residual_beta": -2086.357620863799,
+      "correction_applied": true
+    },
+    "group_3+5+9+11": {
+      "quadratic": -3.7613096401442016e-06,
+      "linear": 0.16546172416916832,
+      "intercept": -1739.1071138560171,
+      "pump_ids": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "residual_alpha": 0.13737967746123764,
+      "residual_beta": -1925.104192872231,
+      "correction_applied": true
+    },
+    "group_1+9": {
+      "quadratic": -2.9992995332668655e-06,
+      "linear": 0.1076945874709791,
+      "intercept": -921.4677226721863,
+      "pump_ids": [
+        1,
+        9
+      ],
+      "residual_alpha": 0.08683493934765343,
+      "residual_beta": -1003.6174551897535,
+      "correction_applied": true
+    },
+    "group_5+9+11": {
+      "quadratic": -3.445817846364978e-06,
+      "linear": 0.16297062129639103,
+      "intercept": -1862.2731003152016,
+      "pump_ids": [
+        5,
+        9,
+        11
+      ],
+      "residual_alpha": 0.1375442646250813,
+      "residual_beta": -1993.8103970352688,
+      "correction_applied": true
+    },
+    "group_7+11": {
+      "quadratic": -3.0487747096409803e-06,
+      "linear": 0.10118896117466275,
+      "intercept": -791.319887606736,
+      "pump_ids": [
+        7,
+        11
+      ],
+      "residual_alpha": 0.08012973438723088,
+      "residual_beta": -873.2616747377726,
+      "correction_applied": true
+    },
+    "group_1+3+5+9": {
+      "quadratic": -3.631294270530679e-06,
+      "linear": 0.17206460587734712,
+      "intercept": -1990.74285881411,
+      "pump_ids": [
+        1,
+        3,
+        5,
+        9
+      ],
+      "residual_alpha": 0.1458026891905024,
+      "residual_beta": -2183.321751333132,
+      "correction_applied": true
+    },
+    "group_7+9": {
+      "quadratic": -5.867670449866339e-07,
+      "linear": 0.024439735634197428,
+      "intercept": -203.40548716035852,
+      "pump_ids": [
+        7,
+        9
+      ],
+      "residual_alpha": 0.01869214348335649,
+      "residual_beta": -309.0317403405402,
+      "correction_applied": true
+    },
+    "group_1+3+5": {
+      "quadratic": -3.297640651417658e-06,
+      "linear": 0.137312263561866,
+      "intercept": -1361.0304724337884,
+      "pump_ids": [
+        1,
+        3,
+        5
+      ],
+      "residual_alpha": 0.11473441862893163,
+      "residual_beta": -1503.9831724208584,
+      "correction_applied": true
+    },
+    "group_1+5": {
+      "quadratic": -2.9821488576384344e-06,
+      "linear": 0.10139857044202918,
+      "intercept": -815.8201167065731,
+      "pump_ids": [
+        1,
+        5
+      ],
+      "residual_alpha": 0.08147641554571576,
+      "residual_beta": -904.3130343974966,
+      "correction_applied": true
+    },
+    "group_3+7": {
+      "quadratic": -5.686052196528364e-07,
+      "linear": 0.02348655891968516,
+      "intercept": -192.8095693308002,
+      "pump_ids": [
+        3,
+        7
+      ],
+      "residual_alpha": 0.01876734848613363,
+      "residual_beta": -303.2694122751764,
+      "correction_applied": true
+    },
+    "group_7+9+11": {
+      "quadratic": -3.382428328754001e-06,
+      "linear": 0.16161621511826355,
+      "intercept": -1868.2002863279436,
+      "pump_ids": [
+        7,
+        9,
+        11
+      ],
+      "residual_alpha": 0.13687291657692133,
+      "residual_beta": -1999.7682659909322,
+      "correction_applied": true
+    },
+    "group_1+3+5+11": {
+      "quadratic": -6.0933019351850256e-06,
+      "linear": 0.27974808647992494,
+      "intercept": -3147.237594301446,
+      "pump_ids": [
+        1,
+        3,
+        5,
+        11
+      ],
+      "residual_alpha": 0.2381745351564893,
+      "residual_beta": -3316.132020771323,
+      "correction_applied": true
+    },
+    "group_3+5+9": {
+      "quadratic": -9.65648356376834e-07,
+      "linear": 0.05107018943586996,
+      "intercept": -620.635056110067,
+      "pump_ids": [
+        3,
+        5,
+        9
+      ],
+      "residual_alpha": 0.04198384911844057,
+      "residual_beta": -780.6904086434737,
+      "correction_applied": true
+    },
+    "group_3+9": {
+      "quadratic": -6.49145412892244e-07,
+      "linear": 0.02641286646165108,
+      "intercept": -221.106723961214,
+      "pump_ids": [
+        3,
+        9
+      ],
+      "residual_alpha": 0.02007310467111978,
+      "residual_beta": -325.1926987893125,
+      "correction_applied": true
+    },
+    "group_3+5": {
+      "quadratic": -6.319947372638132e-07,
+      "linear": 0.02264930294530567,
+      "intercept": -151.97014328819753,
+      "pump_ids": [
+        3,
+        5
+      ],
+      "residual_alpha": 0.017247034381786625,
+      "residual_beta": -262.39930328965227,
+      "correction_applied": true
+    },
+    "group_1+3+7": {
+      "quadratic": -3.234251133806681e-06,
+      "linear": 0.14013147603992462,
+      "intercept": -1445.0938388891477,
+      "pump_ids": [
+        1,
+        3,
+        7
+      ],
+      "residual_alpha": 0.11823668923695778,
+      "residual_beta": -1588.0772218191394,
+      "correction_applied": true
+    },
+    "group_1+3+7+9": {
+      "quadratic": -3.5679047529197016e-06,
+      "linear": 0.17341453744047097,
+      "intercept": -2060.611817045267,
+      "pump_ids": [
+        1,
+        3,
+        7,
+        9
+      ],
+      "residual_alpha": 0.14783567888359378,
+      "residual_beta": -2253.2213925072106,
+      "correction_applied": true
+    },
+    "group_9+11": {
+      "quadratic": -3.129314902880388e-06,
+      "linear": 0.11100991541657654,
+      "intercept": -938.8706171677876,
+      "pump_ids": [
+        9,
+        11
+      ],
+      "residual_alpha": 0.08833013727216489,
+      "residual_beta": -1014.4385361825466,
+      "correction_applied": true
+    },
+    "group_1+7": {
+      "quadratic": -2.9187593400274576e-06,
+      "linear": 0.10131798258975498,
+      "intercept": -833.4406486786124,
+      "pump_ids": [
+        1,
+        7
+      ],
+      "residual_alpha": 0.08207888582340908,
+      "residual_beta": -921.9642493124575,
+      "correction_applied": true
+    },
+    "group_3+5+11": {
+      "quadratic": -3.427656021031181e-06,
+      "linear": 0.14750897969158214,
+      "intercept": -1504.4774308311632,
+      "pump_ids": [
+        3,
+        5,
+        11
+      ],
+      "residual_alpha": 0.1231110047375618,
+      "residual_beta": -1640.848317315425,
+      "correction_applied": true
+    },
+    "group_1+9+11": {
+      "quadratic": -5.794960817034233e-06,
+      "linear": 0.2323392511768162,
+      "intercept": -2269.088616653146,
+      "pump_ids": [
+        1,
+        9,
+        11
+      ],
+      "residual_alpha": 0.19248389666298923,
+      "residual_beta": -2377.1800756535204,
+      "correction_applied": true
+    },
+    "group_3+7+11": {
+      "quadratic": -3.364266503420204e-06,
+      "linear": 0.14587013974523974,
+      "intercept": -1503.802056656308,
+      "pump_ids": [
+        3,
+        7,
+        11
+      ],
+      "residual_alpha": 0.12215522292118693,
+      "residual_beta": -1640.2036260834911,
+      "correction_applied": true
+    },
+    "group_5+7+9": {
+      "quadratic": -9.032699884712238e-07,
+      "linear": 0.047416334951220926,
+      "intercept": -565.8094080649882,
+      "pump_ids": [
+        5,
+        7,
+        9
+      ],
+      "residual_alpha": 0.0389221642734819,
+      "residual_beta": -727.4050389504781,
+      "correction_applied": true
+    },
+    "group_5+9": {
+      "quadratic": -6.501565625976107e-07,
+      "linear": 0.026764097659906852,
+      "intercept": -223.98529533443354,
+      "pump_ids": [
+        5,
+        9
+      ],
+      "residual_alpha": 0.020333447379098406,
+      "residual_beta": -329.5808655716937,
+      "correction_applied": true
+    },
+    "group_1+5+9": {
+      "quadratic": -3.315802476751455e-06,
+      "linear": 0.162851771403319,
+      "intercept": -1941.1034942409592,
+      "pump_ids": [
+        1,
+        5,
+        9
+      ],
+      "residual_alpha": 0.13924554475309522,
+      "residual_beta": -2079.2226044638346,
+      "correction_applied": true
+    },
+    "group_1+3": {
+      "quadratic": -2.981137707933068e-06,
+      "linear": 0.07296608440102537,
+      "intercept": -331.48920527830137,
+      "pump_ids": [
+        1,
+        3
+      ],
+      "residual_alpha": 0.0531348179949891,
+      "residual_beta": -418.4725275600632,
+      "correction_applied": true
+    },
+    "group_1+3+7+11": {
+      "quadratic": -6.029912417574049e-06,
+      "linear": 0.345354112197708,
+      "intercept": -4867.015933448267,
+      "pump_ids": [
+        1,
+        3,
+        7,
+        11
+      ],
+      "residual_alpha": 0.30446361900423985,
+      "residual_beta": -5035.941042861065,
+      "correction_applied": true
+    },
+    "group_5+11": {
+      "quadratic": -3.112164227251957e-06,
+      "linear": 0.1057283126120451,
+      "intercept": -852.4271434406669,
+      "pump_ids": [
+        5,
+        11
+      ],
+      "residual_alpha": 0.08398602769464572,
+      "residual_beta": -934.3382476287821,
+      "correction_applied": true
+    },
+    "group_1+5+9+11": {
+      "quadratic": -6.111463760518823e-06,
+      "linear": 0.3220393070721247,
+      "intercept": -4185.868889131814,
+      "pump_ids": [
+        1,
+        5,
+        9,
+        11
+      ],
+      "residual_alpha": 0.2794373740313996,
+      "residual_beta": -4349.929725837497,
+      "correction_applied": true
+    },
+    "group_3+11": {
+      "quadratic": -3.1111530775465907e-06,
+      "linear": 0.10233238982043963,
+      "intercept": -795.9434972422594,
+      "pump_ids": [
+        3,
+        11
+      ],
+      "residual_alpha": 0.0806809933933174,
+      "residual_beta": -876.3450060212128,
+      "correction_applied": true
+    },
+    "group_1+3+9": {
+      "quadratic": -3.3147913270460888e-06,
+      "linear": 0.12940212942243604,
+      "intercept": -1222.4464894599585,
+      "pump_ids": [
+        1,
+        3,
+        9
+      ],
+      "residual_alpha": 0.10588679126248941,
+      "residual_beta": -1359.0560042736722,
+      "correction_applied": true
+    },
+    "group_3+7+9": {
+      "quadratic": -9.022588387658571e-07,
+      "linear": 0.04937858264643355,
+      "intercept": -617.839640521396,
+      "pump_ids": [
+        3,
+        7,
+        9
+      ],
+      "residual_alpha": 0.040975300458971665,
+      "residual_beta": -777.9256759977242,
+      "correction_applied": true
+    },
+    "group_1+7+9": {
+      "quadratic": -3.2524129591404784e-06,
+      "linear": 0.16265055774874468,
+      "intercept": -1973.7591211747892,
+      "pump_ids": [
+        1,
+        7,
+        9
+      ],
+      "residual_alpha": 0.13972738922848843,
+      "residual_beta": -2111.9089143405863,
+      "correction_applied": true
+    },
+    "group_5+7": {
+      "quadratic": -5.69616369358203e-07,
+      "linear": 0.020089400480461077,
+      "intercept": -119.24268133891022,
+      "pump_ids": [
+        5,
+        7
+      ],
+      "residual_alpha": 0.015279301556632399,
+      "residual_beta": -231.2121196924481,
+      "correction_applied": true
+    },
+    "group_1+3+9+11": {
+      "quadratic": -6.110452610813457e-06,
+      "linear": 0.25912175645882485,
+      "intercept": -2708.871524506254,
+      "pump_ids": [
+        1,
+        3,
+        9,
+        11
+      ],
+      "residual_alpha": 0.21661071190837694,
+      "residual_beta": -2871.422765802775,
+      "correction_applied": true
+    },
+    "group_3+5+7": {
+      "quadratic": -8.851081631374263e-07,
+      "linear": 0.042424212964145294,
+      "intercept": -446.5659999179363,
+      "pump_ids": [
+        3,
+        5,
+        7
+      ],
+      "residual_alpha": 0.034958424003695664,
+      "residual_beta": -612.9952205676208,
+      "correction_applied": true
+    },
+    "group_1+7+11": {
+      "quadratic": -5.714420623794825e-06,
+      "linear": 0.22508228169211913,
+      "intercept": -2160.2168347326115,
+      "pump_ids": [
+        1,
+        7,
+        11
+      ],
+      "residual_alpha": 0.18684747853527195,
+      "residual_beta": -2274.6821618492636,
+      "correction_applied": true
+    },
+    "group_3+9+11": {
+      "quadratic": -3.4448066966596114e-06,
+      "linear": 0.12432835238013258,
+      "intercept": -1091.1281514202237,
+      "pump_ids": [
+        3,
+        9,
+        11
+      ],
+      "residual_alpha": 0.09899288419909999,
+      "residual_beta": -1221.1558527311292,
+      "correction_applied": true
+    }
+  }
+}

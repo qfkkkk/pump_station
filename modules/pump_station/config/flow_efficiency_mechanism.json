@@ -1,0 +1,63 @@
+{
+  "curve_type": "flow_efficiency_mechanism",
+  "fitted_pumps": [
+    "pump_1",
+    "pump_3",
+    "pump_5",
+    "pump_7",
+    "pump_9",
+    "pump_11"
+  ],
+  "total_pumps": 6,
+  "equation_format": "efficiency = aQ² + bQ + c",
+  "units": {
+    "flow": "m³/h",
+    "head": "",
+    "power": "",
+    "efficiency": "%"
+  },
+  "coefficients": {
+    "pump_1": {
+      "quadratic": -5.04677803858136e-06,
+      "linear": 0.046673816673752214,
+      "intercept": -24.08236208167483,
+      "r_squared": 0.9273978391046626,
+      "rmse": 0.9409150812631718
+    },
+    "pump_3": {
+      "quadratic": -9.881408349787644e-07,
+      "linear": 0.01830034560452229,
+      "intercept": -0.6412098125136225,
+      "r_squared": 0.9743842638589106,
+      "rmse": 0.8079195515314103
+    },
+    "pump_5": {
+      "quadratic": -1.1073011161207824e-06,
+      "linear": 0.02141969896147012,
+      "intercept": -14.252026750192087,
+      "r_squared": 0.9906324865270634,
+      "rmse": 0.33658410373666015
+    },
+    "pump_7": {
+      "quadratic": -8.886262866100829e-07,
+      "linear": 0.017882587833746664,
+      "intercept": -0.4105413290153024,
+      "r_squared": 0.9930880052340126,
+      "rmse": 0.5093351172352368
+    },
+    "pump_9": {
+      "quadratic": -9.176303350983216e-07,
+      "linear": 0.019057953294687926,
+      "intercept": -4.436147823931606,
+      "r_squared": 0.9207475263025006,
+      "rmse": 1.3731797381533652
+    },
+    "pump_11": {
+      "quadratic": -4.929926924599909e-06,
+      "linear": 0.04724739654655482,
+      "intercept": -31.49445772398829,
+      "r_squared": 0.6878443010806663,
+      "rmse": 0.382272898453575
+    }
+  }
+}

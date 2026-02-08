@@ -1,0 +1,137 @@
+# 包含以下模型
+model_name:
+  water_flow_predict: 出厂水量预测模型
+  pressure_predict: 出厂水压预测模型
+  pump_flow_head: 流量扬程模型
+  pump_flow_energy: 流量能耗模型
+  pump_config: 泵组模型
+
+# 送水泵站各模型点位表时序数据
+input_point:
+  # 流量预测模型
+  water_flow_predict:
+    SSBF_ZZ: 
+      P_102A: SSBF_ZO_Press_P_102A_Press #102A总出水管瞬时压力
+      P_102B: SSBF_ZO_Press_P_102B_Press #102B总出水管瞬时压力
+      P_102C: SSBF_ZO_Press_P_102C_Press #102C总出水管瞬时压力
+      TO_1400_3_: SSBF_ZO_Flow_ChuShui_FT102A_Instant #北部水厂DN2200管A出水总管瞬时流量
+      PUMP102A_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShui_FT102A_Total #送水总站泵房FT102A总出水表底数实时值
+      FT_102A_TOTAL_FX: SSBF_ZO_Flow_ChuShui_FT102A_Total_FX #FT102A反向累计流量
+      TO_1400_4_: SSBF_ZO_Flow_ChuShui_FT102B_Instant #北部水厂DN2200管B出水总管瞬时流量
+      PUMP102B_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShui_FT102B_Total #PUMP102B_TOATL_READ_LONG
+      TO_1400_5_: SSBF_ZO_Flow_ChuShui_FT102C_Instant #北部水厂DN2200管C出水总管瞬时流量
+      PUMP102C_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShui_FT102C_Total #送水总站泵房FT102C总出水表底数实时值
+      TH_16sTH01_2_.PV: SSBF_ZO_Temperature_WenDu_1_Temp #1_温度过程值
+      TH_16sTH02_2_.PV: SSBF_ZO_Temperature_WenDu_2_Temp #2_温度过程值
+      TH_16sTH03_2_.PV: SSBF_ZO_Temperature_WenDu_3_Temp #3_温度过程值
+  # 压力预测模型
+  pressure_predict:
+    SSBF_ZZ: 
+      P_102A: SSBF_ZO_Press_P_102A_Press #102A总出水管瞬时压力
+      P_102B: SSBF_ZO_Press_P_102B_Press #102B总出水管瞬时压力
+      P_102C: SSBF_ZO_Press_P_102C_Press #102C总出水管瞬时压力
+      TO_1400_3_: SSBF_ZO_Flow_ChuShui_FT102A_Instant #北部水厂DN2200管A出水总管瞬时流量
+      PUMP102A_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShui_FT102A_Total #送水总站泵房FT102A总出水表底数实时值
+      FT_102A_TOTAL_FX: SSBF_ZO_Flow_ChuShui_FT102A_Total_FX #FT102A反向累计流量
+      TO_1400_4_: SSBF_ZO_Flow_ChuShui_FT102B_Instant #北部水厂DN2200管B出水总管瞬时流量
+      PUMP102B_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShui_FT102B_Total #PUMP102B_TOATL_READ_LONG
+      TO_1400_5_: SSBF_ZO_Flow_ChuShui_FT102C_Instant #北部水厂DN2200管C出水总管瞬时流量
+      PUMP102C_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShui_FT102C_Total #送水总站泵房FT102C总出水表底数实时值
+      TH_16sTH01_2_.PV: SSBF_ZO_Temperature_WenDu_1_Temp #1_温度过程值
+      TH_16sTH02_2_.PV: SSBF_ZO_Temperature_WenDu_2_Temp #2_温度过程值
+      TH_16sTH03_2_.PV: SSBF_ZO_Temperature_WenDu_3_Temp #3_温度过程值
+  # 泵组流量扬程曲线
+  pump_flow_head:
+    SSBF_ZZ: 
+      SS_PUMP1_PUMP_Rear_P: SSBF_Zi_1_Press_Pump_Behind_Press #S送水机组1号送水泵泵后压力
+      SS_PUMP1_PUMP_Front_P: SSBF_Zi_1_Press_Pump_Front_Press #S送水机组1号送水泵泵前压力
+      SS_PUMP11_PUMP_Rear_P: SSBF_Zi_11_Press_Pump_Behind_Press #S送水机组11号送水泵泵后压力
+      SS_PUMP11_PUMP_Front_P: SSBF_Zi_11_Press_Pump_Front_Press #S送水机组11号送水泵泵前压力
+      SS_PUMP3_PUMP_Rear_P: SSBF_Zi_3_Press_Pump_Behind_Press #S送水机组3号送水泵泵后压力
+      SS_PUMP3_PUMP_Front_P: SSBF_Zi_3_Press_Pump_Front_Press #S送水机组3号送水泵泵前压力
+      SS_PUMP5_PUMP_Rear_P: SSBF_Zi_5_Press_Pump_Behind_Press #S送水机组5号送水泵泵后压力
+      SS_PUMP5_PUMP_Front_P: SSBF_Zi_5_Press_Pump_Front_Press #S送水机组5号送水泵泵前压力
+      SS_PUMP7_PUMP_Rear_P: SSBF_Zi_7_Press_Pump_Behind_Press #S送水机组7号送水泵泵后压力
+      SS_PUMP7_PUMP_Front_P: SSBF_Zi_7_Press_Pump_Front_Press #S送水机组7号送水泵泵前压力
+      SS_PUMP9_PUMP_Rear_P: SSBF_Zi_9_Press_Pump_Behind_Press #S送水机组9号送水泵泵后压力
+      SS_PUMP9_PUMP_Front_P: SSBF_Zi_9_Press_Pump_Front_Press #S送水机组9号送水泵泵前压力
+      Flow_FT160x_1_.PV: SSBF_ZO_Flow_ChuShuiGuan_1_Instant #送水总站泵房1#送水泵出水管瞬时流量
+      PUMP01_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_1_Total #送水总站泵房1#送水泵出水管总流量
+      Flow_FT160x_3_.PV: SSBF_ZO_Flow_ChuShuiGuan_3_Instant #送水总站泵房3#送水泵出水管瞬时流量
+      PUMP03_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_3_Total #送水总站泵房3#送水泵出水管总流量
+      Flow_FT160x_5_.PV: SSBF_ZO_Flow_ChuShuiGuan_5_Instant #送水总站泵房5#送水泵出水管瞬时流量
+      PUMP05_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_5_Total #送水总站泵房5#送水泵出水管总流量
+      Flow_FT160x_7_.PV: SSBF_ZO_Flow_ChuShuiGuan_7_Instant #送水总站泵房7#送水泵出水管瞬时流量
+      PUMP07_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_7_Total #送水总站泵房7#送水泵出水管总流量
+      Flow_FT160x_9_.PV: SSBF_ZO_Flow_ChuShuiGuan_9_Instant #送水总站泵房9#送水泵出水管瞬时流量
+      PUMP09_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_9_Total #送水总站泵房9#送水泵出水管总流量
+      Flow_FT160x_11_.PV: SSBF_ZO_Flow_ChuShuiGuan_11_Instant #送水总站泵房11#送水泵出水管瞬时流量
+      PUMP11_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_11_Total #送水总站泵房11#送水泵出水管总流量
+  # 泵组流量能耗曲线：
+  pump_flow_energy:
+    SSBF_ZZ: 
+      Flow_FT160x_1_.PV: SSBF_ZO_Flow_ChuShuiGuan_1_Instant #送水总站泵房1#送水泵出水管瞬时流量
+      PUMP01_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_1_Total #送水总站泵房1#送水泵出水管总流量
+      Flow_FT160x_3_.PV: SSBF_ZO_Flow_ChuShuiGuan_3_Instant #送水总站泵房3#送水泵出水管瞬时流量
+      PUMP03_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_3_Total #送水总站泵房3#送水泵出水管总流量
+      Flow_FT160x_5_.PV: SSBF_ZO_Flow_ChuShuiGuan_5_Instant #送水总站泵房5#送水泵出水管瞬时流量
+      PUMP05_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_5_Total #送水总站泵房5#送水泵出水管总流量
+      Flow_FT160x_7_.PV: SSBF_ZO_Flow_ChuShuiGuan_7_Instant #送水总站泵房7#送水泵出水管瞬时流量
+      PUMP07_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_7_Total #送水总站泵房7#送水泵出水管总流量
+      Flow_FT160x_9_.PV: SSBF_ZO_Flow_ChuShuiGuan_9_Instant #送水总站泵房9#送水泵出水管瞬时流量
+      PUMP09_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_9_Total #送水总站泵房9#送水泵出水管总流量
+      Flow_FT160x_11_.PV: SSBF_ZO_Flow_ChuShuiGuan_11_Instant #送水总站泵房11送水泵出水管瞬时流量
+      PUMP11_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_11_Total #送水总站泵房11送水泵出水管总流量
+    DZDS_PLC220:
+      L31:49: CanShu_DSC_YC_YC_6204_EP_Z #DSC_摇测_6204_EP_Z
+      L32:49: CanShu_DSC_YC_YC_6204_EP_Z_hour #正向有功电度小时表底数
+      F11:25: CanShu_DSC_YC_YC_6204_F #DSC_摇测_6204_F
+      F11:22: CanShu_DSC_YC_YC_6204_P #DSC_摇测_6204_P
+      L31:53: CanShu_DSC_YC_YC_6206_EP_Z #DSC_摇测_6206_EP_Z
+      L32:53: CanShu_DSC_YC_YC_6206_EP_Z_hour #正向有功电度小时表底数
+      F11:51: CanShu_DSC_YC_YC_6206_F #DSC_摇测_6206_F
+      F11:48: CanShu_DSC_YC_YC_6206_P #DSC_摇测_6206_P
+      L31:24: CanShu_DSC_YC_YC_6107_EP_Z #DSC_摇测_6107_EP_Z
+      L32:24: CanShu_DSC_YC_YC_6107_EP_Z_hour #正向有功电度小时表底数
+      F10:90: CanShu_DSC_YC_YC_6107_F #DSC_摇测_6107_F
+      F10:87: CanShu_DSC_YC_YC_6107_P #DSC_摇测_6107_P
+      L31:28: CanShu_DSC_YC_YC_6109_EP_Z #DSC_摇测_6109_EP_Z
+      L32:28: CanShu_DSC_YC_YC_6109_EP_Z_hour #正向有功电度小时表底数
+      F10:116: CanShu_DSC_YC_YC_6109_F #DSC_摇测_6109_F
+      F10:113: CanShu_DSC_YC_YC_6109_P #DSC_摇测_6109_P
+      L31:57: CanShu_DSC_YC_YC_6208_EP_Z #DSC_摇测_6208_EP_Z
+      L32:57: CanShu_DSC_YC_YC_6208_EP_Z_hour #正向有功电度小时表底数
+      F11:77: CanShu_DSC_YC_YC_6208_F #DSC_摇测_6208_F
+      F11:74: CanShu_DSC_YC_YC_6208_P #DSC_摇测_6208_P
+      L31:32: CanShu_DSC_YC_YC_6111_EP_Z #DSC_摇测_6111_EP_Z
+      L32:32: CanShu_DSC_YC_YC_6111_EP_Z_hour #正向有功电度小时表底数
+      F10:142: CanShu_DSC_YC_YC_6111_F #DSC_摇测_6111_F
+      F10:139: CanShu_DSC_YC_YC_6111_P #DSC_摇测_6111_P
+  # 健康度
+  # health_degree:
+  pump_config:
+    SSBF_ZZ:
+      SS_PUMP1_PUMP_Rear_P: SSBF_Zi_1_Press_Pump_Behind_Press #S送水机组1号送水泵泵后压力
+      SS_PUMP1_PUMP_Front_P: SSBF_Zi_1_Press_Pump_Front_Press #S送水机组1号送水泵泵前压力
+      SS_PUMP11_PUMP_Rear_P: SSBF_Zi_11_Press_Pump_Behind_Press #S送水机组11号送水泵泵后压力
+      SS_PUMP11_PUMP_Front_P: SSBF_Zi_11_Press_Pump_Front_Press #S送水机组11号送水泵泵前压力
+      SS_PUMP3_PUMP_Rear_P: SSBF_Zi_3_Press_Pump_Behind_Press #S送水机组3号送水泵泵后压力
+      SS_PUMP3_PUMP_Front_P: SSBF_Zi_3_Press_Pump_Front_Press #S送水机组3号送水泵泵前压力
+      SS_PUMP5_PUMP_Rear_P: SSBF_Zi_5_Press_Pump_Behind_Press #S送水机组5号送水泵泵后压力
+      SS_PUMP5_PUMP_Front_P: SSBF_Zi_5_Press_Pump_Front_Press #S送水机组5号送水泵泵前压力
+      SS_PUMP7_PUMP_Rear_P: SSBF_Zi_7_Press_Pump_Behind_Press #S送水机组7号送水泵泵后压力
+      SS_PUMP7_PUMP_Front_P: SSBF_Zi_7_Press_Pump_Front_Press #S送水机组7号送水泵泵前压力
+      SS_PUMP9_PUMP_Rear_P: SSBF_Zi_9_Press_Pump_Behind_Press #S送水机组9号送水泵泵后压力
+      SS_PUMP9_PUMP_Front_P: SSBF_Zi_9_Press_Pump_Front_Press #S送水机组9号送水泵泵前压力
+      Flow_FT160x_1_.PV: SSBF_ZO_Flow_ChuShuiGuan_1_Instant #送水总站泵房1#送水泵出水管瞬时流量
+      PUMP01_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_1_Total #送水总站泵房1#送水泵出水管总流量
+      Flow_FT160x_3_.PV: SSBF_ZO_Flow_ChuShuiGuan_3_Instant #送水总站泵房3#送水泵出水管瞬时流量
+      PUMP03_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_3_Total #送水总站泵房3#送水泵出水管总流量
+      Flow_FT160x_5_.PV: SSBF_ZO_Flow_ChuShuiGuan_5_Instant #送水总站泵房5#送水泵出水管瞬时流量
+      PUMP05_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_5_Total #送水总站泵房5#送水泵出水管总流量
+      Flow_FT160x_7_.PV: SSBF_ZO_Flow_ChuShuiGuan_7_Instant #送水总站泵房7#送水泵出水管瞬时流量
+      PUMP07_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_7_Total #送水总站泵房7#送水泵出水管总流量
+      Flow_FT160x_9_.PV: SSBF_ZO_Flow_ChuShuiGuan_9_Instant #送水总站泵房9#送水泵出水管瞬时流量
+      PUMP09_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_9_Total #送水总站泵房9#送水泵出水管总流量
+      Flow_FT160x_11_.PV: SSBF_ZO_Flow_ChuShuiGuan_11_Instant #送水总站泵房11#送水泵出水管瞬时流量
+      PUMP11_TOATL_READ_LONG: SSBF_ZO_Flow_ChuShuiGuan_11_Total #送水总站泵房11#送水泵出水管总流量

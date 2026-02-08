@@ -1,0 +1,84 @@
+{
+  "curve_type": "flow_head_mechanism",
+  "fitted_pumps": [
+    "pump_1",
+    "pump_3",
+    "pump_5",
+    "pump_7",
+    "pump_9",
+    "pump_11"
+  ],
+  "total_pumps": 6,
+  "units": {
+    "flow": "m³/h",
+    "head": "m",
+    "power": "",
+    "efficiency": ""
+  },
+  "coefficients": {
+    "pump_1": {
+      "quadratic": -2.6656459141538447e-06,
+      "linear": 0.0059755131681723875,
+      "intercept": 103.98906641630947,
+      "r_squared": 0.9919253192877864,
+      "rmse": 0.45287980741308287,
+      "residual_alpha": -0.011200063201242932,
+      "residual_beta": 71.46552643069413,
+      "correction_applied": false
+    },
+    "pump_3": {
+      "quadratic": -3.1549179377922327e-07,
+      "linear": -0.0040150887291993745,
+      "intercept": 133.2891932514732,
+      "r_squared": 0.9907800690997047,
+      "rmse": 0.3942105215801287,
+      "residual_alpha": -0.006670778765820322,
+      "residual_beta": 78.82941095532665,
+      "correction_applied": true
+    },
+    "pump_5": {
+      "quadratic": -3.165029434845899e-07,
+      "linear": 0.002074374263700854,
+      "intercept": 63.54020569384096,
+      "r_squared": 0.959852577718361,
+      "rmse": 0.8753500115373564,
+      "residual_alpha": -0.0006722042631972421,
+      "residual_beta": 7.570827988532763,
+      "correction_applied": true
+    },
+    "pump_7": {
+      "quadratic": -2.5311342587361306e-07,
+      "linear": -0.003656935447270147,
+      "intercept": 128.4717982579135,
+      "r_squared": 0.9967422076851784,
+      "rmse": 0.2757839667501941,
+      "residual_alpha": -0.00572045584420073,
+      "residual_beta": 72.47173760968379,
+      "correction_applied": true
+    },
+    "pump_9": {
+      "quadratic": -3.3365361911302074e-07,
+      "linear": -0.0005226065777760957,
+      "intercept": 106.73392814081373,
+      "r_squared": 0.9323477162603021,
+      "rmse": 1.2886191505712148,
+      "residual_alpha": -0.004206678331686447,
+      "residual_beta": 57.10773560886175,
+      "correction_applied": true
+    },
+    "pump_11": {
+      "quadratic": -2.7956612837673674e-06,
+      "linear": 0.01899570639050129,
+      "intercept": 25.941726482807017,
+      "r_squared": 0.9932310597823558,
+      "rmse": 0.16381928697158876,
+      "correction_applied": false
+    }
+  },
+  "equation_format": "head = AQ² + BQ + C (corrected)",
+  "correction_info": {
+    "correction_method": "residual_based",
+    "correction_date": "2025-12-14 18:45:11",
+    "original_config": "/Users/shunjielou/Desktop/Industry_AI/代码/WaterAI/modules/pump_station/config/flow_head_mechanism.json"
+  }
+}

@@ -1,0 +1,58 @@
+{
+    "curve_type": "flow_power_calibrated",
+    "equation_format": "power = aQ\u00b2 + bQ + c",
+    "units": {
+        "flow": "m\u00b3/h",
+        "power": "kW"
+    },
+    "coefficients": {
+        "pump_1": {
+            "quadratic": -1.6398027426799717e-05,
+            "linear": 0.21132414943691916,
+            "intercept": 220.7122182614277,
+            "rmse": 230.02208017238013,
+            "samples": 74540,
+            "initial_rmse": 281.2126535743817
+        },
+        "pump_3": {
+            "quadratic": -1.291213048047937e-06,
+            "linear": 0.08698402714289494,
+            "intercept": 641.9476340446064,
+            "rmse": 633.1665218855715,
+            "samples": 74540,
+            "initial_rmse": 769.018572444073
+        },
+        "pump_5": {
+            "quadratic": -5.334381979271653e-06,
+            "linear": 0.1497726182494916,
+            "intercept": 445.14791490143153,
+            "rmse": 509.6668639544774,
+            "samples": 74540,
+            "initial_rmse": 598.9096264384973
+        },
+        "pump_7": {
+            "quadratic": -1.0924081490395157e-06,
+            "linear": 0.09023129966963037,
+            "intercept": 679.5319035469798,
+            "rmse": 639.8990282243545,
+            "samples": 74540,
+            "initial_rmse": 795.3257702003344
+        },
+        "pump_9": {
+            "quadratic": -3.1765037452898914e-06,
+            "linear": 0.12541163034069713,
+            "intercept": 578.5103723332825,
+            "rmse": 543.8015054777471,
+            "samples": 74540,
+            "initial_rmse": 677.7718247079259
+        },
+        "pump_11": {
+            "quadratic": -1.8428084700190784e-05,
+            "linear": 0.22948971179104566,
+            "intercept": 160.37138997498425,
+            "rmse": 161.08060402220136,
+            "samples": 74540,
+            "initial_rmse": 200.93275861330503
+        }
+    }
+}

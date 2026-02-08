@@ -1,0 +1,731 @@
+{
+  "curve_type": "group_efficiency_curve",
+  "equation_format": "efficiency = aQ² + bQ + c",
+  "generation_date": "2025-12-16",
+  "source_configs": {
+    "flow_head": "/Users/shunjielou/Desktop/Industry_AI/代码/WaterAI/modules/pump_station/config/flow_head.json",
+    "group_flow_head": "/Users/shunjielou/Desktop/Industry_AI/代码/WaterAI/modules/pump_station/config/group_flow_head.json",
+    "flow_efficiency": "/Users/shunjielou/Desktop/Industry_AI/代码/WaterAI/modules/pump_station/config/flow_efficiency_mechanism.json"
+  },
+  "units": {
+    "flow": "m³/h",
+    "efficiency": "%"
+  },
+  "calculation_method": "基于水力功率叠加原理计算泵组效率",
+  "coefficients": {
+    "group_1+5+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1147.6019848873295,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        5,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+7+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1444.5400552193948,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        3,
+        7,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_1+3+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1501.2894469497514,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        3,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+5+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1181.463827145294,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_1+9": {
+      "quadratic": 7.518432302449563e-06,
+      "linear": -0.00709012343445092,
+      "intercept": 1.1189618733375433,
+      "r_squared": 0.9720984464728261,
+      "rmse": 0.9042287153142465,
+      "pump_ids": [
+        1,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_5+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1019.5852709593954,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        5,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_7+11": {
+      "quadratic": 9.611539883774263e-06,
+      "linear": -0.013309813950281357,
+      "intercept": 3.246246378232336,
+      "r_squared": 0.9210151668057949,
+      "rmse": 1.3848016324506938,
+      "pump_ids": [
+        7,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+3+5+9": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1349.5054435335292,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        3,
+        5,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_7+9": {
+      "quadratic": 6.833911606159788e-07,
+      "linear": 0.007490548661965328,
+      "intercept": -2.1631041589789692,
+      "r_squared": 0.9893641788251845,
+      "rmse": 0.5211599507865896,
+      "pump_ids": [
+        7,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+3+5": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1342.5347535227725,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        3,
+        5
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_1+5": {
+      "quadratic": 6.309936327519428e-06,
+      "linear": -0.008791008377422109,
+      "intercept": 2.1632852429331386,
+      "r_squared": 0.941102249911831,
+      "rmse": 0.7705148979430235,
+      "pump_ids": [
+        1,
+        5
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_3+7": {
+      "quadratic": -2.4399233054042416e-07,
+      "linear": 0.009071415130307006,
+      "intercept": -0.5416673208948292,
+      "r_squared": 0.9999994898252828,
+      "rmse": 0.0034405666487419455,
+      "pump_ids": [
+        3,
+        7
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_7+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1370.3535750581966,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        7,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_1+3+5+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1277.4763625912447,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        3,
+        5,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+5+9": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1214.5180395948382,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        3,
+        5,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+9": {
+      "quadratic": 6.990055468324407e-07,
+      "linear": 0.007492881647537781,
+      "intercept": -2.163726732694137,
+      "r_squared": 0.9894638492446926,
+      "rmse": 0.5207418541308485,
+      "pump_ids": [
+        3,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_3+5": {
+      "quadratic": 6.620229402015029e-06,
+      "linear": -0.009085834708375517,
+      "intercept": 2.2030140292667846,
+      "r_squared": 0.9417525181329492,
+      "rmse": 0.8194055386562833,
+      "pump_ids": [
+        3,
+        5
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+3+7": {
+      "quadratic": 4.759651942377481e-06,
+      "linear": -0.007405088504976836,
+      "intercept": 2.004097331229442,
+      "r_squared": 0.7814189293960396,
+      "rmse": 1.0495900618886247,
+      "pump_ids": [
+        1,
+        3,
+        7
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+3+7+9": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1612.5816716076301,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        3,
+        7,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_9+11": {
+      "quadratic": 8.305205909886778e-06,
+      "linear": -0.01153495244922059,
+      "intercept": 2.822020567266864,
+      "r_squared": 0.9226869961577041,
+      "rmse": 1.1782425806358463,
+      "pump_ids": [
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+7": {
+      "quadratic": 8.23788712369603e-06,
+      "linear": -0.007505142716552982,
+      "intercept": 1.109506520561262,
+      "r_squared": 0.9672441966916261,
+      "rmse": 1.101252051454388,
+      "pump_ids": [
+        1,
+        7
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_3+5+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1118.4792650051256,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        3,
+        5,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_1+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1402.3954529040213,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+7+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1469.2475691039267,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        3,
+        7,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_5+7+9": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1211.5988816312174,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        5,
+        7,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_5+9": {
+      "quadratic": 5.807455460685517e-06,
+      "linear": -0.007989504228375825,
+      "intercept": 1.9419309480255298,
+      "r_squared": 0.9421174798549209,
+      "rmse": 0.7142161658261205,
+      "pump_ids": [
+        5,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+5+9": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1243.6407594770421,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        5,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_1+3": {
+      "quadratic": 8.241790750682035e-06,
+      "linear": -0.007479369459688931,
+      "intercept": 1.097713441855835,
+      "r_squared": 0.9669489806755567,
+      "rmse": 1.1097076679546853,
+      "pump_ids": [
+        1,
+        3
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+3+7+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1540.5525906653456,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        3,
+        7,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_5+11": {
+      "quadratic": 4.48639947013031e-06,
+      "linear": -0.006466255868689027,
+      "intercept": 1.6397173785269679,
+      "r_squared": 0.9197265061849604,
+      "rmse": 0.6180798915628523,
+      "pump_ids": [
+        5,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+5+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1203.3058670569471,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        5,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+11": {
+      "quadratic": 9.67908074671991e-06,
+      "linear": -0.013391499694681225,
+      "intercept": 3.2633648770737786,
+      "r_squared": 0.9209525031409928,
+      "rmse": 1.3967309828219598,
+      "pump_ids": [
+        3,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+3+9": {
+      "quadratic": 4.298476666322306e-06,
+      "linear": -0.006684450227679158,
+      "intercept": 1.8083169180204848,
+      "r_squared": 0.7825402014779459,
+      "rmse": 0.9454648112677503,
+      "pump_ids": [
+        1,
+        3,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_3+7+9": {
+      "quadratic": 1.595531094477181e-06,
+      "linear": 0.0027182199216587697,
+      "intercept": -1.199404588133998,
+      "r_squared": 0.9729645646486899,
+      "rmse": 0.5742311034471148,
+      "pump_ids": [
+        3,
+        7,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+7+9": {
+      "quadratic": 4.273923207208047e-06,
+      "linear": -0.006647270512678871,
+      "intercept": 1.7985043269144612,
+      "r_squared": 0.7822717640361453,
+      "rmse": 0.9405868506647764,
+      "pump_ids": [
+        1,
+        7,
+        9
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_5+7": {
+      "quadratic": 6.547063465564372e-06,
+      "linear": -0.00899220684945992,
+      "intercept": 2.1819028263872458,
+      "r_squared": 0.9416828852057235,
+      "rmse": 0.8100820025839831,
+      "pump_ids": [
+        5,
+        7
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "二次多项式拟合"
+    },
+    "group_1+3+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1468.5714636037635,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        3,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+5+7": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1310.4928756769477,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        3,
+        5,
+        7
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_1+7+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1498.3702889861308,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        1,
+        7,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    },
+    "group_3+9+11": {
+      "quadratic": 0.0,
+      "linear": 0.0,
+      "intercept": 1373.2727330218172,
+      "r_squared": 0.0,
+      "rmse": 0.0,
+      "pump_ids": [
+        3,
+        9,
+        11
+      ],
+      "flow_range": {
+        "min": 100,
+        "max": 2000,
+        "step": 50
+      },
+      "calculation_note": "简化处理：有效数据点不足，使用平均值"
+    }
+  }
+}
